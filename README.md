@@ -1,6 +1,14 @@
 <a name="readme-top"></a>
 
-# 
+# LA - MapReduce
+
+
+Finish the implementation described in the Map-Reduce Implementation video. Submit a single .txt file describing all the map-reduce queries. The solution is already available.
+
+Submission:
+
+    la_first_last_mapreduce.txt describing all the map-reduce queries. 
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
